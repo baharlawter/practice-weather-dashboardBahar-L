@@ -5,7 +5,7 @@ import java.net.URL;
 import org.json.JSONObject;
 
 public class WeatherService {
-    private static final String API_KEY = "YOUR_API_KEY_HERE";
+    private static final String API_KEY = "0f9676ddf591dda389074775edc122a6";
 
     public String getWeather(String city) throws Exception {
         String urlString = "http://api.openweathermap.org/data/2.5/weather?q="
